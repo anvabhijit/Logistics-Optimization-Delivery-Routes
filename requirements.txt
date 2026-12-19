@@ -1,0 +1,2 @@
+# Only needed to regenerate the static dashboard chart. SQL runner uses Python stdlib.
+matplotlib>=3.9,<4

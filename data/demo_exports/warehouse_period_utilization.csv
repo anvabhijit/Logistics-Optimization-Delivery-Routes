@@ -1,0 +1,5 @@
+Warehouse_ID,Observed_Days,Shipments_Handled,Period_Capacity,Utilization_Pct
+W002,30,199,210,94.76
+W004,30,213,270,78.89
+W001,30,157,240,65.42
+W003,30,151,240,62.92

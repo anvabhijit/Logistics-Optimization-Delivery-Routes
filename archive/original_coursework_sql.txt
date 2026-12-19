@@ -1,0 +1,403 @@
+-- ARCHIVE ONLY: Original coursework SQL as supplied.
+-- This is historical and intentionally not an execution script. See the revised sql/ workflow.
+
+-- creating.sql
+USE fedex_project;
+
+CREATE TABLE orders (
+    Order_ID VARCHAR(20) PRIMARY KEY,
+    Customer_ID VARCHAR(20),
+    Order_Date DATETIME,
+    Route_ID VARCHAR(20),
+    Warehouse_ID VARCHAR(20),
+    Order_Amount DECIMAL(10,2),
+    Delivery_Type VARCHAR(20),
+    Payment_Mode VARCHAR(20)
+);
+
+CREATE TABLE routes (
+    Route_ID VARCHAR(20) PRIMARY KEY,
+    Source_City VARCHAR(50),
+    Source_Country VARCHAR(50),
+    Destination_City VARCHAR(50),
+    Destination_Country VARCHAR(50),
+    Distance_KM INT,
+    Avg_Transit_Time_Hours INT
+);
+
+CREATE TABLE warehouses (
+    Warehouse_ID VARCHAR(20) PRIMARY KEY,
+    City VARCHAR(50),
+    Country VARCHAR(50),
+    Capacity_per_day INT,
+    Manager_Name VARCHAR(50)
+);
+
+CREATE TABLE delivery_agents (
+    Agent_ID VARCHAR(20) PRIMARY KEY,
+    Agent_Name VARCHAR(50),
+    Zone VARCHAR(50),
+    Zone_Country VARCHAR(50),
+    Experience_Years INT,
+    Avg_Rating DECIMAL(3,2)
+);
+
+CREATE TABLE shipments (
+    Shipment_ID VARCHAR(20) PRIMARY KEY,
+    Order_ID VARCHAR(20),
+    Agent_ID VARCHAR(20),
+    Route_ID VARCHAR(20),
+    Warehouse_ID VARCHAR(20),
+    Pickup_Date DATETIME,
+    Delivery_Date DATETIME,
+    Delivery_Status VARCHAR(30),
+    Delay_Hours DECIMAL(10,2),
+    Delivery_Feedback VARCHAR(200)
+);
+ALTER TABLE shipments ADD Delay_Reason VARCHAR(50);
+
+-- task 1.sql
+SELECT Order_ID, COUNT(*) 
+FROM orders
+GROUP BY Order_ID
+HAVING COUNT(*) > 1;
+
+SELECT Shipment_ID, COUNT(*) 
+FROM shipments
+GROUP BY Shipment_ID
+HAVING COUNT(*) > 1;
+
+SELECT *
+FROM shipments
+WHERE Delay_Hours IS NULL;
+
+SELECT Order_ID, Order_Date 
+FROM orders
+LIMIT 10;
+
+SELECT Shipment_ID, Pickup_Date, Delivery_Date
+FROM shipments
+LIMIT 10;
+
+SELECT Shipment_ID, Pickup_Date, Delivery_Date
+FROM shipments
+WHERE Delivery_Date < Pickup_Date;
+
+SELECT o.Order_ID, o.Route_ID
+FROM orders o
+LEFT JOIN routes r ON o.Route_ID = r.Route_ID
+WHERE r.Route_ID IS NULL;
+
+SELECT o.Order_ID, o.Warehouse_ID
+FROM orders o
+LEFT JOIN warehouses w ON o.Warehouse_ID = w.Warehouse_ID
+WHERE w.Warehouse_ID IS NULL;
+
+SELECT s.Shipment_ID, s.Order_ID
+FROM shipments s
+LEFT JOIN orders o ON s.Order_ID = o.Order_ID
+WHERE o.Order_ID IS NULL;
+
+SELECT s.Shipment_ID, s.Route_ID
+FROM shipments s
+LEFT JOIN routes r ON s.Route_ID = r.Route_ID
+WHERE r.Route_ID IS NULL;
+
+SELECT s.Shipment_ID, s.Agent_ID
+FROM shipments s
+LEFT JOIN delivery_agents a ON s.Agent_ID = a.Agent_ID
+WHERE a.Agent_ID IS NULL;
+
+SELECT s.Shipment_ID, s.Warehouse_ID
+FROM shipments s
+LEFT JOIN warehouses w ON s.Warehouse_ID = w.Warehouse_ID
+WHERE w.Warehouse_ID IS NULL;
+
+
+
+-- task 2.sql
+SELECT 
+    Shipment_ID,
+    Route_ID,
+    Pickup_Date,
+    Delivery_Date,
+    TIMESTAMPDIFF(HOUR, Pickup_Date, Delivery_Date) AS Calculated_Delay_Hours
+FROM shipments
+LIMIT 20;
+
+SELECT 
+    Route_ID,
+    AVG(Delay_Hours) AS Avg_Delay
+FROM shipments
+GROUP BY Route_ID
+ORDER BY Avg_Delay DESC
+LIMIT 10;
+
+SELECT 
+    Shipment_ID,
+    Warehouse_ID,
+    Delay_Hours,
+    RANK() OVER (PARTITION BY Warehouse_ID ORDER BY Delay_Hours DESC) AS Delay_Rank
+FROM shipments
+ORDER BY Warehouse_ID, Delay_Rank;
+
+SELECT 
+    o.Delivery_Type,
+    AVG(s.Delay_Hours) AS Avg_Delay
+FROM orders o
+JOIN shipments s ON o.Order_ID = s.Order_ID
+GROUP BY o.Delivery_Type;
+
+
+-- task 3.sql
+SELECT 
+    Route_ID,
+    AVG(TIMESTAMPDIFF(HOUR, Pickup_Date, Delivery_Date)) AS Avg_Transit_Time
+FROM shipments
+GROUP BY Route_ID;
+
+SELECT 
+    Route_ID,
+    AVG(Delay_Hours) AS Avg_Delay
+FROM shipments
+GROUP BY Route_ID
+ORDER BY Avg_Delay DESC;
+
+SELECT 
+    r.Route_ID,
+    r.Distance_KM,
+    AVG(TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date)) AS Avg_Transit_Time,
+    (r.Distance_KM / AVG(TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date))) AS Efficiency_Ratio
+FROM routes r
+JOIN shipments s ON r.Route_ID = s.Route_ID
+GROUP BY r.Route_ID, r.Distance_KM
+ORDER BY Efficiency_Ratio ASC;
+
+SELECT 
+    r.Route_ID,
+    r.Distance_KM,
+    AVG(TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date)) AS Avg_Transit_Time,
+    (r.Distance_KM / AVG(TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date))) AS Efficiency_Ratio
+FROM routes r
+JOIN shipments s ON r.Route_ID = s.Route_ID
+GROUP BY r.Route_ID, r.Distance_KM
+ORDER BY Efficiency_Ratio ASC
+LIMIT 3;
+
+SELECT 
+    r.Route_ID,
+    COUNT(*) AS Total_Shipments,
+    SUM(
+        CASE 
+            WHEN TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date) > r.Avg_Transit_Time_Hours 
+            THEN 1 ELSE 0 
+        END
+    ) AS Delayed_Shipments,
+    (SUM(
+        CASE 
+            WHEN TIMESTAMPDIFF(HOUR, s.Pickup_Date, s.Delivery_Date) > r.Avg_Transit_Time_Hours 
+            THEN 1 ELSE 0 
+        END
+    ) / COUNT(*)) * 100 AS Delay_Percentage
+FROM routes r
+JOIN shipments s ON r.Route_ID = s.Route_ID
+GROUP BY r.Route_ID
+HAVING Delay_Percentage > 20
+ORDER BY Delay_Percentage DESC;
+
+
+
+-- task 4.sql
+SELECT 
+    Warehouse_ID,
+    AVG(Delay_Hours) AS Avg_Delay
+FROM shipments
+GROUP BY Warehouse_ID
+ORDER BY Avg_Delay DESC
+LIMIT 3;
+
+SELECT 
+    Warehouse_ID,
+    COUNT(*) AS Total_Shipments,
+    SUM(CASE WHEN Delay_Hours > 0 THEN 1 ELSE 0 END) AS Delayed_Shipments,
+    (SUM(CASE WHEN Delay_Hours > 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS Delay_Percentage
+FROM shipments
+GROUP BY Warehouse_ID
+ORDER BY Delay_Percentage DESC;
+
+WITH GlobalAvg AS (
+    SELECT AVG(Delay_Hours) AS Global_Avg_Delay
+    FROM shipments
+),
+WarehouseAvg AS (
+    SELECT 
+        Warehouse_ID,
+        AVG(Delay_Hours) AS Warehouse_Avg_Delay
+    FROM shipments
+    GROUP BY Warehouse_ID
+)
+SELECT 
+    w.Warehouse_ID,
+    w.Warehouse_Avg_Delay,
+    g.Global_Avg_Delay
+FROM WarehouseAvg w
+CROSS JOIN GlobalAvg g
+WHERE w.Warehouse_Avg_Delay > g.Global_Avg_Delay
+ORDER BY w.Warehouse_Avg_Delay DESC;
+
+SELECT 
+    Warehouse_ID,
+    COUNT(*) AS Total_Shipments,
+    SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+    (SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage,
+    RANK() OVER (ORDER BY 
+        (SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 DESC
+    ) AS Performance_Rank
+FROM shipments
+GROUP BY Warehouse_ID;
+
+
+-- task 5.sql
+SELECT
+    s.Agent_ID,
+    s.Route_ID,
+    COUNT(*) AS Total_Shipments,
+    SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+    (SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage,
+    RANK() OVER (
+        PARTITION BY s.Route_ID 
+        ORDER BY (SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 DESC
+    ) AS Performance_Rank
+FROM shipments s
+GROUP BY s.Agent_ID, s.Route_ID
+ORDER BY s.Route_ID, Performance_Rank;
+
+SELECT
+    Agent_ID,
+    COUNT(*) AS Total_Shipments,
+    SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+    (SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage
+FROM shipments
+GROUP BY Agent_ID
+HAVING On_Time_Percentage < 85
+ORDER BY On_Time_Percentage ASC;
+
+WITH AgentPerformance AS (
+    SELECT
+        s.Agent_ID,
+        COUNT(*) AS Total_Shipments,
+        SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+        (SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage
+    FROM shipments s
+    GROUP BY s.Agent_ID
+)
+SELECT * FROM AgentPerformance;
+WITH AgentPerformance AS (
+    SELECT
+        s.Agent_ID,
+        COUNT(*) AS Total_Shipments,
+        SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+        (SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage
+    FROM shipments s
+    GROUP BY s.Agent_ID
+)
+SELECT 
+    ap.Agent_ID,
+    ap.On_Time_Percentage,
+    da.Rating,
+    da.Experience_Years
+FROM AgentPerformance ap
+JOIN delivery_agents da ON ap.Agent_ID = da.Agent_ID
+ORDER BY ap.On_Time_Percentage DESC
+LIMIT 5;
+WITH AgentPerformance AS (
+    SELECT
+        s.Agent_ID,
+        COUNT(*) AS Total_Shipments,
+        SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) AS On_Time_Shipments,
+        (SUM(CASE WHEN s.Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS On_Time_Percentage
+    FROM shipments s
+    GROUP BY s.Agent_ID
+)
+SELECT 
+    ap.Agent_ID,
+    ap.On_Time_Percentage,
+    da.Rating,
+    da.Experience_Years
+FROM AgentPerformance ap
+JOIN delivery_agents da ON ap.Agent_ID = da.Agent_ID
+ORDER BY ap.On_Time_Percentage ASC
+LIMIT 5;
+
+
+
+-- task 6.sql
+SELECT 
+    Shipment_ID,
+    Order_ID,
+    Route_ID,
+    Delivery_Date,
+    CASE
+        WHEN Delivery_Date IS NOT NULL THEN 'Delivered'
+        ELSE 'In Transit'
+    END AS Status
+FROM shipments;
+
+SELECT 
+    Route_ID,
+    SUM(CASE WHEN Delivery_Date IS NULL THEN 1 ELSE 0 END) AS InTransit_Count,
+    COUNT(*) AS Total_Shipments,
+    (SUM(CASE WHEN Delivery_Date IS NULL THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS InTransit_Percentage
+FROM shipments
+GROUP BY Route_ID
+HAVING InTransit_Percentage > 50;
+
+SELECT delay_reason, COUNT(*) AS Count
+FROM shipments
+GROUP BY delay_reason
+ORDER BY Count DESC;
+
+SELECT 
+    Shipment_ID,
+    Order_ID,
+    Route_ID,
+    Delay_Hours,
+    Pickup_Date,
+    Delivery_Date
+FROM shipments
+WHERE Delay_Hours > 120
+ORDER BY Delay_Hours DESC;
+
+
+-- task 7.sql
+SELECT 
+    o.Warehouse_ID,
+    AVG(s.Delay_Hours) AS Avg_Delay_Hours
+FROM shipments s
+JOIN orders o ON s.Order_ID = o.Order_ID
+GROUP BY o.Warehouse_ID
+ORDER BY Avg_Delay_Hours DESC;
+
+SELECT 
+    COUNT(*) AS Total_Shipments,
+    SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) AS OnTime_Shipments,
+    (SUM(CASE WHEN Delay_Hours = 0 THEN 1 ELSE 0 END) / COUNT(*)) * 100 AS OnTime_Percentage
+FROM shipments;
+
+SELECT 
+    Route_ID,
+    AVG(Delay_Hours) AS Avg_Delay_Hours
+FROM shipments
+GROUP BY Route_ID
+ORDER BY Avg_Delay_Hours DESC;
+
+SELECT 
+    w.Warehouse_ID,
+    COUNT(s.Shipment_ID) AS Shipments_Handled,
+    w.Capacity_per_day,
+    (COUNT(s.Shipment_ID) / w.Capacity_per_day) * 100 AS Utilization_Percentage
+FROM warehouses w
+LEFT JOIN shipments s ON w.Warehouse_ID = s.Warehouse_ID
+GROUP BY w.Warehouse_ID, w.Capacity_per_day
+ORDER BY Utilization_Percentage DESC;
+

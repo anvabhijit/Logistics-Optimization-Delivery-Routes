@@ -1,0 +1,9 @@
+Route_ID,Source_City,Destination_City,Distance_KM,Delivered_Shipments,Avg_Transit_Hours,Avg_Delay_Hours,Distance_Time_KMH,Delay_Pct
+R001,Hyderabad,Bengaluru,570,97,11.57,0.95,49.26,8.25
+R002,Hyderabad,Chennai,630,52,14.87,1.82,42.38,19.23
+R003,Mumbai,Delhi,1400,71,31.14,3.97,44.96,30.99
+R004,Mumbai,Dubai,1930,101,22.53,5.23,85.66,47.52
+R005,Dubai,Singapore,5850,76,22.21,1.32,263.39,10.53
+R006,Dubai,London,5500,57,28.83,5.75,190.75,40.35
+R007,Singapore,Hong Kong,2590,73,17.73,2.86,146.06,17.81
+R008,Singapore,Sydney,6300,129,25.79,2.78,244.27,24.03

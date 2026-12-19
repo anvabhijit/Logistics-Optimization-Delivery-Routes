@@ -1,0 +1,721 @@
+Shipment_ID,Order_ID,Route_ID,Warehouse_ID,Agent_ID,Source_Country,Source_City,Destination_City,Delivery_Type,Pickup_Day,Delivery_Status,Transit_Hours,Expected_Hours,Calculated_Delay_Hours,On_Time,Delay_Reason
+S0001,O0001,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-01,Delivered,148.0,16,132.0,0,Customs
+S0002,O0002,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-01,Delivered,21.0,22,0,1,
+S0003,O0003,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-01,Delivered,20.0,22,0,1,
+S0004,O0004,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-01,In Transit,,28,,,
+S0005,O0005,R006,W003,A009,UAE,Dubai,London,Express,2025-11-01,Returned,,24,,,
+S0006,O0006,R006,W003,A009,UAE,Dubai,London,Express,2025-11-01,Delivered,36.0,24,12.0,0,Capacity constraint
+S0007,O0007,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-01,Delivered,22.0,24,0,1,
+S0008,O0008,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-01,Delivered,42.0,24,18.0,0,Weather
+S0009,O0009,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-01,Delivered,17.0,18,0,1,
+S0010,O0010,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-01,In Transit,,12,,,
+S0011,O0011,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-01,In Transit,,24,,,
+S0012,O0012,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-01,In Transit,,22,,,
+S0013,O0013,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-01,Delivered,11.5,12,0,1,
+S0014,O0014,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-01,Delivered,22.0,24,0,1,
+S0015,O0015,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-01,Delivered,13.0,12,1.0,0,Weather
+S0016,O0016,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-01,In Transit,,24,,,
+S0017,O0017,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-01,Delivered,20.0,22,0,1,
+S0018,O0018,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-01,Delivered,48.0,24,24.0,0,Capacity constraint
+S0019,O0019,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-01,Delivered,15.0,18,0,1,
+S0020,O0020,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-01,Delivered,24.5,24,0.5,0,Traffic
+S0021,O0021,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-01,In Transit,,28,,,
+S0022,O0022,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-01,Delivered,22.0,22,0,1,
+S0023,O0023,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-01,Delivered,21.0,24,0,1,
+S0024,O0024,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-01,Delivered,11.0,12,0,1,
+S0025,O0025,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-02,Delivered,18.0,18,0,1,
+S0026,O0026,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-02,Delivered,21.0,24,0,1,
+S0027,O0027,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-02,Delivered,27.0,28,0,1,
+S0028,O0028,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-02,Delivered,13.5,14,0,1,
+S0029,O0029,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-02,In Transit,,24,,,
+S0030,O0030,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-02,Delivered,24.5,24,0.5,0,Customs
+S0031,O0031,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-02,Delivered,13.5,14,0,1,
+S0032,O0032,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-02,Delivered,24.0,24,0,1,
+S0033,O0033,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-02,Delivered,16.0,18,0,1,
+S0034,O0034,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-02,Delivered,34.0,28,6.0,0,Capacity constraint
+S0035,O0035,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-02,Delivered,22.0,22,0,1,
+S0036,O0036,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-02,Delivered,17.5,18,0,1,
+S0037,O0037,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-02,Delivered,36.0,18,18.0,0,Customs
+S0038,O0038,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-02,Delivered,24.0,18,6.0,0,Traffic
+S0039,O0039,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-02,Delivered,21.5,22,0,1,
+S0040,O0040,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-02,Delivered,21.5,22,0,1,
+S0041,O0041,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-02,Delivered,12.0,14,0,1,
+S0042,O0042,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-02,Delivered,16.0,18,0,1,
+S0043,O0043,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-02,Delivered,10.0,12,0,1,
+S0044,O0044,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-02,Delivered,21.0,22,0,1,
+S0045,O0045,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-02,Delivered,13.0,16,0,1,
+S0046,O0046,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-02,Delivered,10.0,12,0,1,
+S0047,O0047,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-02,Delivered,10.0,12,0,1,
+S0048,O0048,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-02,Delivered,20.0,22,0,1,
+S0049,O0049,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-03,Delivered,15.0,16,0,1,
+S0050,O0050,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-03,Delivered,18.5,18,0.5,0,Weather
+S0051,O0051,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-03,Delivered,26.0,24,2.0,0,Capacity constraint
+S0052,O0052,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-03,Delivered,12.0,12,0,1,
+S0053,O0053,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-03,Delivered,16.0,16,0,1,
+S0054,O0054,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-03,Delivered,22.0,22,0,1,
+S0055,O0055,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-03,Delivered,16.0,18,0,1,
+S0056,O0056,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-03,Delivered,28.0,24,4.0,0,Weather
+S0057,O0057,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-03,Delivered,34.0,28,6.0,0,Customs
+S0058,O0058,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-03,Delivered,25.0,28,0,1,
+S0059,O0059,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-03,Delivered,13.0,16,0,1,
+S0060,O0060,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-03,Delivered,22.0,18,4.0,0,Customs
+S0061,O0061,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-03,Delivered,9.0,12,0,1,
+S0062,O0062,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-03,Delivered,28.0,28,0,1,
+S0063,O0063,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-03,Delivered,22.0,22,0,1,
+S0064,O0064,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-03,Delivered,34.0,28,6.0,0,Weather
+S0065,O0065,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-03,Delivered,21.0,24,0,1,
+S0066,O0066,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-03,Delivered,28.0,24,4.0,0,Capacity constraint
+S0067,O0067,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-03,Delivered,20.0,22,0,1,
+S0068,O0068,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-03,Delivered,12.0,12,0,1,
+S0069,O0069,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-03,Delivered,9.0,12,0,1,
+S0070,O0070,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-03,Delivered,18.5,18,0.5,0,Customs
+S0071,O0071,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-03,In Transit,,22,,,
+S0072,O0072,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-03,Delivered,16.0,18,0,1,
+S0073,O0073,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-04,Delivered,16.0,16,0,1,
+S0074,O0074,R006,W003,A009,UAE,Dubai,London,Express,2025-11-04,Delivered,23.5,24,0,1,
+S0075,O0075,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-04,Delivered,30.0,28,2.0,0,Customs
+S0076,O0076,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-04,Delivered,21.0,22,0,1,
+S0077,O0077,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-04,Delivered,17.5,18,0,1,
+S0078,O0078,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-04,Delivered,22.0,24,0,1,
+S0079,O0079,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-04,Delivered,23.5,24,0,1,
+S0080,O0080,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-04,Delivered,22.0,24,0,1,
+S0081,O0081,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-04,Delivered,22.0,24,0,1,
+S0082,O0082,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-04,Delivered,12.0,12,0,1,
+S0083,O0083,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-04,Delivered,23.0,24,0,1,
+S0084,O0084,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-04,Delivered,24.5,24,0.5,0,Customs
+S0085,O0085,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-04,Delivered,36.0,18,18.0,0,Capacity constraint
+S0086,O0086,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-04,Delivered,24.0,18,6.0,0,Capacity constraint
+S0087,O0087,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-04,Delivered,10.0,12,0,1,
+S0088,O0088,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-04,Delivered,12.5,12,0.5,0,Traffic
+S0089,O0089,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-04,Delivered,23.5,24,0,1,
+S0090,O0090,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-04,Delivered,21.0,22,0,1,
+S0091,O0091,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-04,Delivered,14.0,16,0,1,
+S0092,O0092,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-04,Delivered,22.0,24,0,1,
+S0093,O0093,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-04,Delivered,23.0,24,0,1,
+S0094,O0094,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-04,Delivered,22.0,22,0,1,
+S0095,O0095,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-04,Delivered,24.0,24,0,1,
+S0096,O0096,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-04,In Transit,,28,,,
+S0097,O0097,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-05,Delivered,17.0,18,0,1,
+S0098,O0098,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-05,Delivered,11.0,12,0,1,
+S0099,O0099,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-05,Delivered,12.0,12,0,1,
+S0100,O0100,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-05,Delivered,16.5,16,0.5,0,Customs
+S0101,O0101,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-05,Delivered,23.5,24,0,1,
+S0102,O0102,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-05,Delivered,21.0,22,0,1,
+S0103,O0103,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-05,Delivered,22.0,22,0,1,
+S0104,O0104,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-05,Delivered,9.0,12,0,1,
+S0105,O0105,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-05,Delivered,11.0,14,0,1,
+S0106,O0106,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-05,Delivered,15.0,16,0,1,
+S0107,O0107,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-05,Delivered,30.0,18,12.0,0,Capacity constraint
+S0108,O0108,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-05,In Transit,,22,,,
+S0109,O0109,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-05,Delivered,17.5,18,0,1,
+S0110,O0110,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-05,Delivered,21.0,24,0,1,
+S0111,O0111,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-05,Delivered,21.0,22,0,1,
+S0112,O0112,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-05,Delivered,10.0,12,0,1,
+S0113,O0113,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-05,Delivered,20.0,18,2.0,0,Weather
+S0114,O0114,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-05,Delivered,30.0,24,6.0,0,Traffic
+S0115,O0115,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-05,Delivered,21.0,22,0,1,
+S0116,O0116,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-05,Delivered,27.0,28,0,1,
+S0117,O0117,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-05,Delivered,10.0,12,0,1,
+S0118,O0118,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-05,Delivered,46.0,28,18.0,0,Traffic
+S0119,O0119,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-05,Delivered,21.5,22,0,1,
+S0120,O0120,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-05,Delivered,24.0,24,0,1,
+S0121,O0121,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-06,Delivered,13.0,14,0,1,
+S0122,O0122,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-06,Delivered,23.0,24,0,1,
+S0123,O0123,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-06,Delivered,18.0,18,0,1,
+S0124,O0124,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-06,Delivered,20.0,22,0,1,
+S0125,O0125,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-06,Delivered,42.0,18,24.0,0,Traffic
+S0126,O0126,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-06,Delivered,34.0,22,12.0,0,Weather
+S0127,O0127,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-06,Delivered,25.0,28,0,1,
+S0128,O0128,R006,W003,A008,UAE,Dubai,London,Express,2025-11-06,Delivered,21.0,24,0,1,
+S0129,O0129,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-06,Delivered,11.5,12,0,1,
+S0130,O0130,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-06,Delivered,40.0,28,12.0,0,Capacity constraint
+S0131,O0131,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-06,Delivered,20.0,22,0,1,
+S0132,O0132,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-06,Delivered,19.0,22,0,1,
+S0133,O0133,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-06,Delivered,48.0,24,24.0,0,Customs
+S0134,O0134,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-06,Delivered,20.0,22,0,1,
+S0135,O0135,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-06,Delivered,11.0,12,0,1,
+S0136,O0136,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-06,Delivered,52.0,28,24.0,0,Traffic
+S0137,O0137,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-06,Delivered,28.0,22,6.0,0,Capacity constraint
+S0138,O0138,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-06,Delivered,64.0,28,36.0,0,Capacity constraint
+S0139,O0139,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-06,Delivered,36.0,24,12.0,0,Weather
+S0140,O0140,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-06,Delivered,25.0,24,1.0,0,Customs
+S0141,O0141,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-06,Delivered,26.0,28,0,1,
+S0142,O0142,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-06,Delivered,28.0,24,4.0,0,Weather
+S0143,O0143,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-06,Delivered,28.0,28,0,1,
+S0144,O0144,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-06,Delivered,23.0,24,0,1,
+S0145,O0145,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-07,Delivered,23.5,24,0,1,
+S0146,O0146,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-07,Delivered,21.0,22,0,1,
+S0147,O0147,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-07,Delivered,17.5,18,0,1,
+S0148,O0148,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-07,Delivered,21.0,24,0,1,
+S0149,O0149,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-07,Delivered,11.0,12,0,1,
+S0150,O0150,R006,W003,A007,UAE,Dubai,London,Express,2025-11-07,Delivered,22.0,24,0,1,
+S0151,O0151,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-07,Delivered,14.0,14,0,1,
+S0152,O0152,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-07,Delivered,15.5,16,0,1,
+S0153,O0153,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-07,Delivered,14.0,16,0,1,
+S0154,O0154,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-07,Delivered,14.0,16,0,1,
+S0155,O0155,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-07,Delivered,13.0,16,0,1,
+S0156,O0156,R006,W003,A007,UAE,Dubai,London,Express,2025-11-07,Delivered,23.5,24,0,1,
+S0157,O0157,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-07,Delivered,54.0,18,36.0,0,Weather
+S0158,O0158,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-07,Delivered,15.0,18,0,1,
+S0159,O0159,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-07,Delivered,26.0,28,0,1,
+S0160,O0160,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-07,Delivered,27.0,28,0,1,
+S0161,O0161,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-07,Delivered,26.0,22,4.0,0,Traffic
+S0162,O0162,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-07,Delivered,11.5,12,0,1,
+S0163,O0163,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-07,Delivered,16.0,16,0,1,
+S0164,O0164,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-07,Delivered,10.0,12,0,1,
+S0165,O0165,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-07,Delivered,25.0,28,0,1,
+S0166,O0166,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-07,Delivered,19.0,22,0,1,
+S0167,O0167,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-07,Delivered,9.0,12,0,1,
+S0168,O0168,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-07,Delivered,9.0,12,0,1,
+S0169,O0169,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-08,Delivered,26.0,28,0,1,
+S0170,O0170,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-08,Delivered,13.0,16,0,1,
+S0171,O0171,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-08,Delivered,22.0,22,0,1,
+S0172,O0172,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-08,Delivered,14.0,14,0,1,
+S0173,O0173,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-08,Delivered,21.0,24,0,1,
+S0174,O0174,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-08,Delivered,24.0,18,6.0,0,Customs
+S0175,O0175,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-08,Delivered,60.0,24,36.0,0,Traffic
+S0176,O0176,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-08,Delivered,23.0,24,0,1,
+S0177,O0177,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-08,Delivered,13.0,16,0,1,
+S0178,O0178,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-08,Delivered,64.0,28,36.0,0,Capacity constraint
+S0179,O0179,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-08,Delivered,22.0,18,4.0,0,Weather
+S0180,O0180,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-08,In Transit,,24,,,
+S0181,O0181,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-08,Delivered,23.5,24,0,1,
+S0182,O0182,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-08,Delivered,24.0,24,0,1,
+S0183,O0183,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-08,Delivered,18.0,16,2.0,0,Traffic
+S0184,O0184,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-08,Delivered,28.0,28,0,1,
+S0185,O0185,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-08,Delivered,27.0,28,0,1,
+S0186,O0186,R006,W003,A009,UAE,Dubai,London,Express,2025-11-08,Delivered,21.0,24,0,1,
+S0187,O0187,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-08,Delivered,42.0,18,24.0,0,Customs
+S0188,O0188,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-08,Delivered,12.0,12,0,1,
+S0189,O0189,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-08,Delivered,21.0,24,0,1,
+S0190,O0190,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-08,Delivered,19.0,18,1.0,0,Weather
+S0191,O0191,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-08,Returned,,24,,,
+S0192,O0192,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-08,Delivered,36.0,24,12.0,0,Weather
+S0193,O0193,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-09,Delivered,12.0,14,0,1,
+S0194,O0194,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-09,Delivered,40.0,22,18.0,0,Weather
+S0195,O0195,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-09,Delivered,28.0,28,0,1,
+S0196,O0196,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-09,Returned,,14,,,
+S0197,O0197,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-09,Delivered,20.0,22,0,1,
+S0198,O0198,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-09,Delivered,15.0,16,0,1,
+S0199,O0199,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-09,Delivered,36.0,24,12.0,0,Weather
+S0200,O0200,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-09,Delivered,60.0,24,36.0,0,Capacity constraint
+S0201,O0201,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-09,In Transit,,18,,,
+S0202,O0202,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-09,Delivered,30.0,24,6.0,0,Customs
+S0203,O0203,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-09,Delivered,19.0,22,0,1,
+S0204,O0204,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-09,Delivered,23.5,24,0,1,
+S0205,O0205,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-09,Delivered,17.0,18,0,1,
+S0206,O0206,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-09,In Transit,,14,,,
+S0207,O0207,R006,W003,A007,UAE,Dubai,London,Express,2025-11-09,Delivered,24.0,24,0,1,
+S0208,O0208,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-09,Delivered,28.0,22,6.0,0,Customs
+S0209,O0209,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-09,Delivered,9.0,12,0,1,
+S0210,O0210,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-09,Returned,,28,,,
+S0211,O0211,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-09,Delivered,30.0,28,2.0,0,Weather
+S0212,O0212,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-09,Delivered,15.0,18,0,1,
+S0213,O0213,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-09,Delivered,20.0,18,2.0,0,Traffic
+S0214,O0214,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-09,Delivered,24.0,24,0,1,
+S0215,O0215,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-09,In Transit,,18,,,
+S0216,O0216,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-09,In Transit,,18,,,
+S0217,O0217,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-10,Delivered,20.0,18,2.0,0,Traffic
+S0218,O0218,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-10,Delivered,52.0,28,24.0,0,Traffic
+S0219,O0219,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-10,Delivered,48.0,12,36.0,0,Capacity constraint
+S0220,O0220,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-10,Delivered,21.0,22,0,1,
+S0221,O0221,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-10,Delivered,17.5,18,0,1,
+S0222,O0222,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-10,Returned,,28,,,
+S0223,O0223,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-10,Delivered,12.0,14,0,1,
+S0224,O0224,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-10,Delivered,23.5,24,0,1,
+S0225,O0225,R006,W003,A009,UAE,Dubai,London,Express,2025-11-10,Delivered,22.0,24,0,1,
+S0226,O0226,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-10,Delivered,48.0,24,24.0,0,Traffic
+S0227,O0227,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-10,Delivered,22.0,22,0,1,
+S0228,O0228,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-10,Delivered,15.0,16,0,1,
+S0229,O0229,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-10,Delivered,23.5,24,0,1,
+S0230,O0230,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-10,In Transit,,18,,,
+S0231,O0231,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-10,Delivered,10.0,12,0,1,
+S0232,O0232,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-10,Delivered,15.5,16,0,1,
+S0233,O0233,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-10,Delivered,23.5,24,0,1,
+S0234,O0234,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-10,Delivered,20.0,14,6.0,0,Weather
+S0235,O0235,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-10,Delivered,21.0,22,0,1,
+S0236,O0236,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-10,Delivered,19.0,22,0,1,
+S0237,O0237,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-10,Delivered,20.0,22,0,1,
+S0238,O0238,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-10,In Transit,,22,,,
+S0239,O0239,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-10,Delivered,14.0,14,0,1,
+S0240,O0240,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-10,Delivered,18.5,18,0.5,0,Capacity constraint
+S0241,O0241,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-11,Delivered,29.0,28,1.0,0,Customs
+S0242,O0242,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-11,Delivered,15.5,16,0,1,
+S0243,O0243,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-11,Delivered,25.0,28,0,1,
+S0244,O0244,R006,W003,A009,UAE,Dubai,London,Express,2025-11-11,Delivered,21.0,24,0,1,
+S0245,O0245,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-11,Delivered,40.0,22,18.0,0,Weather
+S0246,O0246,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-11,Delivered,22.0,24,0,1,
+S0247,O0247,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-11,Delivered,13.0,14,0,1,
+S0248,O0248,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-11,Delivered,19.0,18,1.0,0,Traffic
+S0249,O0249,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-11,Delivered,13.0,14,0,1,
+S0250,O0250,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-11,Delivered,42.0,24,18.0,0,Capacity constraint
+S0251,O0251,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-11,Delivered,23.5,24,0,1,
+S0252,O0252,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-11,Delivered,11.5,12,0,1,
+S0253,O0253,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-11,Delivered,21.5,22,0,1,
+S0254,O0254,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-11,Delivered,18.0,18,0,1,
+S0255,O0255,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-11,Delivered,20.0,22,0,1,
+S0256,O0256,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-11,In Transit,,24,,,
+S0257,O0257,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-11,Delivered,28.0,28,0,1,
+S0258,O0258,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-11,Delivered,23.5,24,0,1,
+S0259,O0259,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-11,Returned,,18,,,
+S0260,O0260,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-11,Delivered,30.0,24,6.0,0,Capacity constraint
+S0261,O0261,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-11,Delivered,11.5,12,0,1,
+S0262,O0262,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-11,Delivered,28.0,28,0,1,
+S0263,O0263,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-11,Delivered,27.0,28,0,1,
+S0264,O0264,R006,W003,A009,UAE,Dubai,London,Express,2025-11-11,Delivered,21.0,24,0,1,
+S0265,O0265,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-12,Delivered,22.5,22,0.5,0,Customs
+S0266,O0266,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-12,Delivered,15.5,16,0,1,
+S0267,O0267,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-12,Delivered,16.0,18,0,1,
+S0268,O0268,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-12,Delivered,21.0,24,0,1,
+S0269,O0269,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-12,Delivered,17.0,18,0,1,
+S0270,O0270,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-12,Delivered,13.0,16,0,1,
+S0271,O0271,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-12,Delivered,28.0,28,0,1,
+S0272,O0272,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-12,Delivered,64.0,28,36.0,0,Capacity constraint
+S0273,O0273,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-12,Delivered,16.0,18,0,1,
+S0274,O0274,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-12,Delivered,26.0,24,2.0,0,Capacity constraint
+S0275,O0275,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-12,Delivered,28.0,28,0,1,
+S0276,O0276,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-12,Delivered,14.0,14,0,1,
+S0277,O0277,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-12,In Transit,,12,,,
+S0278,O0278,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-12,Delivered,18.0,18,0,1,
+S0279,O0279,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-12,Delivered,18.0,18,0,1,
+S0280,O0280,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-12,Delivered,21.0,22,0,1,
+S0281,O0281,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-12,Delivered,11.0,12,0,1,
+S0282,O0282,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-12,Delivered,12.0,14,0,1,
+S0283,O0283,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-12,Delivered,21.0,24,0,1,
+S0284,O0284,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-12,Delivered,16.0,16,0,1,
+S0285,O0285,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-12,Returned,,28,,,
+S0286,O0286,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-12,Delivered,22.0,24,0,1,
+S0287,O0287,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-12,Delivered,15.0,18,0,1,
+S0288,O0288,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-12,Delivered,22.0,22,0,1,
+S0289,O0289,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-13,Delivered,21.5,22,0,1,
+S0290,O0290,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Delivered,14.0,16,0,1,
+S0291,O0291,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Delivered,15.0,16,0,1,
+S0292,O0292,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-13,Delivered,10.0,12,0,1,
+S0293,O0293,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-13,Delivered,13.0,14,0,1,
+S0294,O0294,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-13,Delivered,42.0,18,24.0,0,Traffic
+S0295,O0295,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-13,Delivered,23.5,24,0,1,
+S0296,O0296,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-13,Delivered,19.0,18,1.0,0,Weather
+S0297,O0297,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-13,Delivered,27.5,28,0,1,
+S0298,O0298,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-13,Delivered,16.0,18,0,1,
+S0299,O0299,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-13,Delivered,16.0,14,2.0,0,Customs
+S0300,O0300,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-13,Delivered,22.0,24,0,1,
+S0301,O0301,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-13,Delivered,14.0,14,0,1,
+S0302,O0302,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-13,Delivered,32.0,14,18.0,0,Traffic
+S0303,O0303,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-13,Delivered,21.0,24,0,1,
+S0304,O0304,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Returned,,16,,,
+S0305,O0305,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Delivered,15.0,16,0,1,
+S0306,O0306,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-13,Delivered,24.0,24,0,1,
+S0307,O0307,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Delivered,16.0,16,0,1,
+S0308,O0308,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-13,Delivered,24.0,24,0,1,
+S0309,O0309,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-13,Delivered,13.0,14,0,1,
+S0310,O0310,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-13,Delivered,10.0,12,0,1,
+S0311,O0311,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-13,Delivered,15.0,16,0,1,
+S0312,O0312,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-13,Delivered,20.0,16,4.0,0,Capacity constraint
+S0313,O0313,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-14,Delivered,24.0,24,0,1,
+S0314,O0314,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-14,Delivered,26.0,24,2.0,0,Customs
+S0315,O0315,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-14,Delivered,20.0,16,4.0,0,Capacity constraint
+S0316,O0316,R006,W003,A008,UAE,Dubai,London,Express,2025-11-14,Delivered,23.5,24,0,1,
+S0317,O0317,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-14,Delivered,21.0,22,0,1,
+S0318,O0318,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-14,Returned,,18,,,
+S0319,O0319,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-14,Delivered,23.0,24,0,1,
+S0320,O0320,R006,W003,A009,UAE,Dubai,London,Express,2025-11-14,Delivered,23.5,24,0,1,
+S0321,O0321,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-14,Delivered,15.5,16,0,1,
+S0322,O0322,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-14,Delivered,17.5,18,0,1,
+S0323,O0323,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-14,Delivered,27.0,28,0,1,
+S0324,O0324,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-14,Delivered,15.0,18,0,1,
+S0325,O0325,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-14,Delivered,23.5,24,0,1,
+S0326,O0326,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-14,Delivered,26.0,14,12.0,0,Capacity constraint
+S0327,O0327,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-14,Delivered,28.0,28,0,1,
+S0328,O0328,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-14,Delivered,12.0,12,0,1,
+S0329,O0329,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-14,Delivered,23.5,24,0,1,
+S0330,O0330,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-14,Delivered,9.0,12,0,1,
+S0331,O0331,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-14,In Transit,,28,,,
+S0332,O0332,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-14,Delivered,24.5,24,0.5,0,Traffic
+S0333,O0333,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-14,Delivered,48.0,24,24.0,0,Traffic
+S0334,O0334,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-14,Delivered,9.0,12,0,1,
+S0335,O0335,R006,W003,A008,UAE,Dubai,London,Express,2025-11-14,Delivered,60.0,24,36.0,0,Capacity constraint
+S0336,O0336,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-14,Delivered,19.0,18,1.0,0,Weather
+S0337,O0337,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-15,Delivered,23.0,24,0,1,
+S0338,O0338,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-15,Delivered,28.0,28,0,1,
+S0339,O0339,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-15,In Transit,,24,,,
+S0340,O0340,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-15,In Transit,,28,,,
+S0341,O0341,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-15,Delivered,28.0,28,0,1,
+S0342,O0342,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-15,Delivered,21.0,24,0,1,
+S0343,O0343,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-15,Delivered,11.0,12,0,1,
+S0344,O0344,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-15,Delivered,11.5,12,0,1,
+S0345,O0345,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-15,Delivered,16.0,18,0,1,
+S0346,O0346,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-15,Delivered,23.5,24,0,1,
+S0347,O0347,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-15,Delivered,30.0,12,18.0,0,Traffic
+S0348,O0348,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-15,Delivered,11.0,12,0,1,
+S0349,O0349,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-15,Delivered,20.0,16,4.0,0,Weather
+S0350,O0350,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-15,Delivered,16.0,18,0,1,
+S0351,O0351,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-15,Delivered,30.0,12,18.0,0,Weather
+S0352,O0352,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-15,Delivered,21.0,24,0,1,
+S0353,O0353,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-15,Delivered,28.0,16,12.0,0,Traffic
+S0354,O0354,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-15,Delivered,54.0,18,36.0,0,Customs
+S0355,O0355,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-15,Delivered,23.5,24,0,1,
+S0356,O0356,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-15,Delivered,16.0,18,0,1,
+S0357,O0357,R006,W003,A009,UAE,Dubai,London,Express,2025-11-15,Delivered,23.5,24,0,1,
+S0358,O0358,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-15,Delivered,52.0,28,24.0,0,Weather
+S0359,O0359,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-15,Delivered,20.0,22,0,1,
+S0360,O0360,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-15,Delivered,17.0,18,0,1,
+S0361,O0361,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-16,Delivered,13.0,16,0,1,
+S0362,O0362,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-16,Delivered,11.5,12,0,1,
+S0363,O0363,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-16,Delivered,11.0,12,0,1,
+S0364,O0364,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-16,Delivered,21.5,22,0,1,
+S0365,O0365,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-16,Delivered,22.0,24,0,1,
+S0366,O0366,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-16,Delivered,27.0,28,0,1,
+S0367,O0367,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-16,Delivered,12.0,12,0,1,
+S0368,O0368,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-16,Delivered,14.0,14,0,1,
+S0369,O0369,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-16,Delivered,14.0,14,0,1,
+S0370,O0370,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-16,Delivered,12.0,12,0,1,
+S0371,O0371,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-16,Delivered,54.0,18,36.0,0,Weather
+S0372,O0372,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-16,Delivered,32.0,28,4.0,0,Capacity constraint
+S0373,O0373,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-16,Delivered,34.0,16,18.0,0,Weather
+S0374,O0374,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-16,Delivered,34.0,28,6.0,0,Capacity constraint
+S0375,O0375,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-16,Delivered,11.5,12,0,1,
+S0376,O0376,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-16,Delivered,14.0,16,0,1,
+S0377,O0377,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-16,Delivered,32.0,28,4.0,0,Traffic
+S0378,O0378,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-16,Delivered,29.0,28,1.0,0,Customs
+S0379,O0379,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-16,Delivered,21.0,24,0,1,
+S0380,O0380,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-16,Delivered,21.0,22,0,1,
+S0381,O0381,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-16,Delivered,22.0,18,4.0,0,Capacity constraint
+S0382,O0382,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-16,Delivered,15.5,16,0,1,
+S0383,O0383,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-16,Delivered,12.0,12,0,1,
+S0384,O0384,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-16,Delivered,10.0,12,0,1,
+S0385,O0385,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-17,Delivered,15.0,18,0,1,
+S0386,O0386,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-17,Delivered,9.0,12,0,1,
+S0387,O0387,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-17,Delivered,26.0,24,2.0,0,Traffic
+S0388,O0388,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-17,Delivered,10.0,12,0,1,
+S0389,O0389,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-17,Returned,,22,,,
+S0390,O0390,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-17,Delivered,23.5,24,0,1,
+S0391,O0391,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-17,Delivered,13.0,16,0,1,
+S0392,O0392,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-17,Delivered,48.0,24,24.0,0,Capacity constraint
+S0393,O0393,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-17,Delivered,48.0,24,24.0,0,Traffic
+S0394,O0394,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-17,In Transit,,18,,,
+S0395,O0395,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-17,Delivered,12.0,12,0,1,
+S0396,O0396,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-17,Delivered,54.0,18,36.0,0,Traffic
+S0397,O0397,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-17,Delivered,19.0,22,0,1,
+S0398,O0398,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-17,Delivered,20.0,18,2.0,0,Weather
+S0399,O0399,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-17,Delivered,11.0,14,0,1,
+S0400,O0400,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-17,In Transit,,18,,,
+S0401,O0401,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-17,Delivered,54.0,18,36.0,0,Customs
+S0402,O0402,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-17,Delivered,14.0,14,0,1,
+S0403,O0403,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-17,Delivered,30.0,24,6.0,0,Customs
+S0404,O0404,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-17,Delivered,19.0,18,1.0,0,Customs
+S0405,O0405,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-17,Delivered,27.0,28,0,1,
+S0406,O0406,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-17,Delivered,23.5,24,0,1,
+S0407,O0407,R006,W003,A007,UAE,Dubai,London,Express,2025-11-17,Delivered,23.0,24,0,1,
+S0408,O0408,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-17,Delivered,10.0,12,0,1,
+S0409,O0409,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-18,Delivered,16.0,16,0,1,
+S0410,O0410,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-18,Delivered,11.0,12,0,1,
+S0411,O0411,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-18,Delivered,36.0,18,18.0,0,Traffic
+S0412,O0412,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-18,Delivered,24.0,24,0,1,
+S0413,O0413,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-18,Delivered,10.0,12,0,1,
+S0414,O0414,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-18,Delivered,22.0,24,0,1,
+S0415,O0415,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-18,Delivered,13.5,14,0,1,
+S0416,O0416,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-18,Returned,,14,,,
+S0417,O0417,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-18,Delivered,26.0,24,2.0,0,Weather
+S0418,O0418,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-18,Delivered,13.0,14,0,1,
+S0419,O0419,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-18,Delivered,10.0,12,0,1,
+S0420,O0420,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-18,Delivered,22.0,24,0,1,
+S0421,O0421,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-18,Delivered,22.0,24,0,1,
+S0422,O0422,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-18,Delivered,28.0,28,0,1,
+S0423,O0423,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-18,Delivered,14.0,14,0,1,
+S0424,O0424,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-18,Delivered,30.0,28,2.0,0,Weather
+S0425,O0425,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-18,Delivered,10.0,12,0,1,
+S0426,O0426,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-18,Delivered,23.0,24,0,1,
+S0427,O0427,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-18,Delivered,16.0,18,0,1,
+S0428,O0428,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-18,Delivered,27.5,28,0,1,
+S0429,O0429,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-18,Delivered,11.0,14,0,1,
+S0430,O0430,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-18,Delivered,14.0,16,0,1,
+S0431,O0431,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-18,Delivered,21.0,22,0,1,
+S0432,O0432,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-18,Delivered,26.0,28,0,1,
+S0433,O0433,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,21.0,24,0,1,
+S0434,O0434,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-19,Delivered,16.0,18,0,1,
+S0435,O0435,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-19,Delivered,27.0,28,0,1,
+S0436,O0436,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,23.5,24,0,1,
+S0437,O0437,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,24.0,24,0,1,
+S0438,O0438,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,36.0,24,12.0,0,Weather
+S0439,O0439,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-19,Delivered,10.0,12,0,1,
+S0440,O0440,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-19,Delivered,13.0,16,0,1,
+S0441,O0441,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-19,Delivered,21.0,24,0,1,
+S0442,O0442,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-19,Delivered,13.5,14,0,1,
+S0443,O0443,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,21.0,24,0,1,
+S0444,O0444,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-19,Delivered,13.5,14,0,1,
+S0445,O0445,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-19,Delivered,11.0,14,0,1,
+S0446,O0446,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-19,In Transit,,22,,,
+S0447,O0447,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-19,Delivered,14.0,14,0,1,
+S0448,O0448,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-19,In Transit,,16,,,
+S0449,O0449,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-19,Delivered,9.0,12,0,1,
+S0450,O0450,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-19,Delivered,36.0,18,18.0,0,Customs
+S0451,O0451,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-19,Delivered,42.0,24,18.0,0,Customs
+S0452,O0452,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-19,In Transit,,22,,,
+S0453,O0453,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-19,Delivered,11.0,12,0,1,
+S0454,O0454,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-19,Delivered,23.5,24,0,1,
+S0455,O0455,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-19,Delivered,25.0,28,0,1,
+S0456,O0456,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-19,Delivered,14.0,16,0,1,
+S0457,O0457,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-20,Delivered,23.0,24,0,1,
+S0458,O0458,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-20,Delivered,24.0,18,6.0,0,Traffic
+S0459,O0459,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-20,Delivered,13.5,14,0,1,
+S0460,O0460,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-20,Delivered,15.5,16,0,1,
+S0461,O0461,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-20,Delivered,27.0,28,0,1,
+S0462,O0462,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-20,In Transit,,22,,,
+S0463,O0463,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-20,In Transit,,28,,,
+S0464,O0464,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,23.5,24,0,1,
+S0465,O0465,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-20,Delivered,11.0,14,0,1,
+S0466,O0466,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-20,Delivered,11.0,12,0,1,
+S0467,O0467,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-20,Delivered,21.0,24,0,1,
+S0468,O0468,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-20,Delivered,21.5,22,0,1,
+S0469,O0469,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-20,Delivered,18.0,12,6.0,0,Traffic
+S0470,O0470,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,21.0,24,0,1,
+S0471,O0471,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,21.0,24,0,1,
+S0472,O0472,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-20,Delivered,13.5,14,0,1,
+S0473,O0473,R006,W003,A009,UAE,Dubai,London,Express,2025-11-20,Delivered,22.0,24,0,1,
+S0474,O0474,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,23.0,24,0,1,
+S0475,O0475,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-20,Delivered,20.0,22,0,1,
+S0476,O0476,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-20,Delivered,24.0,24,0,1,
+S0477,O0477,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,23.0,24,0,1,
+S0478,O0478,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-20,Delivered,21.0,24,0,1,
+S0479,O0479,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-20,Delivered,19.0,22,0,1,
+S0480,O0480,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-20,Delivered,17.0,18,0,1,
+S0481,O0481,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-21,Delivered,17.5,18,0,1,
+S0482,O0482,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-21,Delivered,15.5,16,0,1,
+S0483,O0483,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-21,Delivered,23.0,24,0,1,
+S0484,O0484,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-21,Delivered,11.5,12,0,1,
+S0485,O0485,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-21,Delivered,16.0,14,2.0,0,Capacity constraint
+S0486,O0486,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-21,Delivered,9.0,12,0,1,
+S0487,O0487,R006,W003,A008,UAE,Dubai,London,Express,2025-11-21,Delivered,23.5,24,0,1,
+S0488,O0488,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-21,Delivered,12.0,12,0,1,
+S0489,O0489,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-21,In Transit,,12,,,
+S0490,O0490,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-21,Delivered,12.0,12,0,1,
+S0491,O0491,R006,W003,A008,UAE,Dubai,London,Express,2025-11-21,Delivered,21.0,24,0,1,
+S0492,O0492,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-21,Delivered,48.0,24,24.0,0,Traffic
+S0493,O0493,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-21,Delivered,17.5,18,0,1,
+S0494,O0494,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-21,Delivered,22.0,16,6.0,0,Customs
+S0495,O0495,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-21,Delivered,16.0,16,0,1,
+S0496,O0496,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-21,Delivered,48.0,24,24.0,0,Customs
+S0497,O0497,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-21,Delivered,30.0,18,12.0,0,Customs
+S0498,O0498,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-21,Delivered,9.0,12,0,1,
+S0499,O0499,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-21,Delivered,11.0,12,0,1,
+S0500,O0500,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-21,Delivered,38.0,14,24.0,0,Capacity constraint
+S0501,O0501,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-21,Delivered,13.5,14,0,1,
+S0502,O0502,R002,W001,A001,India,Hyderabad,Chennai,Express,2025-11-21,Delivered,14.0,14,0,1,
+S0503,O0503,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-21,Delivered,25.0,28,0,1,
+S0504,O0504,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-21,In Transit,,28,,,
+S0505,O0505,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-22,Delivered,21.5,22,0,1,
+S0506,O0506,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-22,Delivered,12.0,12,0,1,
+S0507,O0507,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-22,Delivered,15.0,18,0,1,
+S0508,O0508,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-22,Delivered,10.0,12,0,1,
+S0509,O0509,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-22,Delivered,27.0,28,0,1,
+S0510,O0510,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-22,Delivered,20.0,18,2.0,0,Weather
+S0511,O0511,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-22,Delivered,22.0,18,4.0,0,Capacity constraint
+S0512,O0512,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-22,Delivered,25.0,24,1.0,0,Traffic
+S0513,O0513,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-22,Delivered,9.0,12,0,1,
+S0514,O0514,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-22,Delivered,16.0,16,0,1,
+S0515,O0515,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-22,Delivered,15.0,16,0,1,
+S0516,O0516,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-22,Returned,,28,,,
+S0517,O0517,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-22,Delivered,18.5,18,0.5,0,Capacity constraint
+S0518,O0518,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-22,Delivered,20.0,18,2.0,0,Capacity constraint
+S0519,O0519,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-22,Delivered,20.0,22,0,1,
+S0520,O0520,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-22,Delivered,26.0,24,2.0,0,Traffic
+S0521,O0521,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-22,Delivered,17.5,18,0,1,
+S0522,O0522,R006,W003,A008,UAE,Dubai,London,Express,2025-11-22,Delivered,24.0,24,0,1,
+S0523,O0523,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-22,Delivered,14.0,14,0,1,
+S0524,O0524,R006,W003,A009,UAE,Dubai,London,Express,2025-11-22,Delivered,22.0,24,0,1,
+S0525,O0525,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-22,In Transit,,22,,,
+S0526,O0526,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-22,Delivered,13.0,16,0,1,
+S0527,O0527,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-22,Delivered,12.0,12,0,1,
+S0528,O0528,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-22,Delivered,15.5,16,0,1,
+S0529,O0529,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-23,Delivered,14.0,16,0,1,
+S0530,O0530,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-23,Delivered,15.0,16,0,1,
+S0531,O0531,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-23,Delivered,42.0,18,24.0,0,Traffic
+S0532,O0532,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-23,Delivered,30.0,24,6.0,0,Weather
+S0533,O0533,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-23,Delivered,27.5,28,0,1,
+S0534,O0534,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-23,Delivered,27.5,28,0,1,
+S0535,O0535,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-23,Delivered,13.0,16,0,1,
+S0536,O0536,R006,W003,A009,UAE,Dubai,London,Express,2025-11-23,Delivered,24.0,24,0,1,
+S0537,O0537,R006,W003,A008,UAE,Dubai,London,Express,2025-11-23,Delivered,23.0,24,0,1,
+S0538,O0538,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-23,In Transit,,28,,,
+S0539,O0539,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-23,Delivered,27.5,28,0,1,
+S0540,O0540,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-23,Delivered,20.0,22,0,1,
+S0541,O0541,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-23,Delivered,11.0,14,0,1,
+S0542,O0542,R006,W003,A008,UAE,Dubai,London,Express,2025-11-23,In Transit,,24,,,
+S0543,O0543,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-23,Delivered,15.0,16,0,1,
+S0544,O0544,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-23,Delivered,11.0,12,0,1,
+S0545,O0545,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-23,Delivered,15.0,18,0,1,
+S0546,O0546,R006,W003,A008,UAE,Dubai,London,Express,2025-11-23,Delivered,60.0,24,36.0,0,Traffic
+S0547,O0547,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-23,Delivered,21.0,24,0,1,
+S0548,O0548,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-23,Delivered,9.0,12,0,1,
+S0549,O0549,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-23,Delivered,26.0,14,12.0,0,Traffic
+S0550,O0550,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-23,Delivered,30.0,28,2.0,0,Traffic
+S0551,O0551,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-23,Delivered,12.0,14,0,1,
+S0552,O0552,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-23,Delivered,14.0,16,0,1,
+S0553,O0553,R006,W003,A008,UAE,Dubai,London,Express,2025-11-24,Delivered,21.0,24,0,1,
+S0554,O0554,R006,W003,A009,UAE,Dubai,London,Express,2025-11-24,Delivered,28.0,24,4.0,0,Capacity constraint
+S0555,O0555,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-24,Delivered,13.0,12,1.0,0,Capacity constraint
+S0556,O0556,R006,W003,A008,UAE,Dubai,London,Express,2025-11-24,Delivered,48.0,24,24.0,0,Weather
+S0557,O0557,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-24,Delivered,9.0,12,0,1,
+S0558,O0558,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-24,Delivered,20.0,22,0,1,
+S0559,O0559,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-24,Delivered,23.5,24,0,1,
+S0560,O0560,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-24,Delivered,19.0,18,1.0,0,Traffic
+S0561,O0561,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-24,In Transit,,18,,,
+S0562,O0562,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-24,Delivered,23.0,24,0,1,
+S0563,O0563,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-24,In Transit,,12,,,
+S0564,O0564,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-24,Delivered,24.0,24,0,1,
+S0565,O0565,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-24,Delivered,18.0,18,0,1,
+S0566,O0566,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-24,Delivered,17.0,18,0,1,
+S0567,O0567,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-24,Delivered,21.0,22,0,1,
+S0568,O0568,R006,W003,A009,UAE,Dubai,London,Express,2025-11-24,In Transit,,24,,,
+S0569,O0569,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-24,Delivered,58.0,22,36.0,0,Weather
+S0570,O0570,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-24,Delivered,21.5,22,0,1,
+S0571,O0571,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-24,Delivered,28.0,28,0,1,
+S0572,O0572,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-24,Delivered,18.0,18,0,1,
+S0573,O0573,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-24,Delivered,9.0,12,0,1,
+S0574,O0574,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-24,Delivered,28.0,24,4.0,0,Weather
+S0575,O0575,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-24,Delivered,9.0,12,0,1,
+S0576,O0576,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-24,Delivered,23.0,24,0,1,
+S0577,O0577,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-25,Delivered,15.5,16,0,1,
+S0578,O0578,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-25,Delivered,23.0,24,0,1,
+S0579,O0579,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-25,Delivered,20.0,14,6.0,0,Weather
+S0580,O0580,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-25,Delivered,23.0,24,0,1,
+S0581,O0581,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,54.0,18,36.0,0,Weather
+S0582,O0582,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-25,Delivered,27.5,28,0,1,
+S0583,O0583,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-25,Returned,,16,,,
+S0584,O0584,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,24.0,18,6.0,0,Customs
+S0585,O0585,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,16.0,18,0,1,
+S0586,O0586,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-25,Returned,,16,,,
+S0587,O0587,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-25,Delivered,9.0,12,0,1,
+S0588,O0588,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-25,Delivered,13.0,16,0,1,
+S0589,O0589,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-25,In Transit,,28,,,
+S0590,O0590,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-25,Delivered,30.0,24,6.0,0,Traffic
+S0591,O0591,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-25,Delivered,24.0,24,0,1,
+S0592,O0592,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,17.5,18,0,1,
+S0593,O0593,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,22.0,18,4.0,0,Capacity constraint
+S0594,O0594,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-25,Delivered,16.0,16,0,1,
+S0595,O0595,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-25,Delivered,22.0,22,0,1,
+S0596,O0596,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-25,Delivered,14.5,14,0.5,0,Traffic
+S0597,O0597,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-25,Delivered,19.0,18,1.0,0,Capacity constraint
+S0598,O0598,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-25,Delivered,12.0,12,0,1,
+S0599,O0599,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-25,Delivered,11.0,12,0,1,
+S0600,O0600,R001,W001,A002,India,Hyderabad,Bengaluru,Express,2025-11-25,Delivered,11.0,12,0,1,
+S0601,O0601,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-26,Delivered,9.0,12,0,1,
+S0602,O0602,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-26,Delivered,22.0,22,0,1,
+S0603,O0603,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-26,Delivered,22.0,24,0,1,
+S0604,O0604,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-26,Delivered,17.0,18,0,1,
+S0605,O0605,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-26,Delivered,20.0,22,0,1,
+S0606,O0606,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-26,Delivered,26.0,28,0,1,
+S0607,O0607,R006,W003,A008,UAE,Dubai,London,Express,2025-11-26,Returned,,24,,,
+S0608,O0608,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-26,Delivered,14.0,16,0,1,
+S0609,O0609,R003,W002,A006,India,Mumbai,Delhi,Standard,2025-11-26,In Transit,,28,,,
+S0610,O0610,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-26,Delivered,23.5,24,0,1,
+S0611,O0611,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-26,Delivered,9.0,12,0,1,
+S0612,O0612,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-26,Delivered,11.0,12,0,1,
+S0613,O0613,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-26,Delivered,14.0,16,0,1,
+S0614,O0614,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-26,Delivered,16.0,18,0,1,
+S0615,O0615,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-26,Delivered,14.0,16,0,1,
+S0616,O0616,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-26,Delivered,21.0,22,0,1,
+S0617,O0617,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-26,Delivered,20.0,16,4.0,0,Capacity constraint
+S0618,O0618,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-26,Delivered,26.0,28,0,1,
+S0619,O0619,R006,W003,A008,UAE,Dubai,London,Express,2025-11-26,Returned,,24,,,
+S0620,O0620,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-26,Delivered,30.0,18,12.0,0,Capacity constraint
+S0621,O0621,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-26,Delivered,20.0,22,0,1,
+S0622,O0622,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-26,Delivered,14.0,16,0,1,
+S0623,O0623,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-26,Delivered,11.0,14,0,1,
+S0624,O0624,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-26,Delivered,20.0,22,0,1,
+S0625,O0625,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-27,Delivered,34.0,28,6.0,0,Traffic
+S0626,O0626,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-27,Delivered,17.5,18,0,1,
+S0627,O0627,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-27,Returned,,18,,,
+S0628,O0628,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-27,Delivered,18.5,18,0.5,0,Traffic
+S0629,O0629,R007,W004,A010,Singapore,Singapore,Hong Kong,Standard,2025-11-27,Delivered,16.0,16,0,1,
+S0630,O0630,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-27,In Transit,,18,,,
+S0631,O0631,R008,W004,A011,Singapore,Singapore,Sydney,Express,2025-11-27,Delivered,23.5,24,0,1,
+S0632,O0632,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-27,Delivered,60.0,24,36.0,0,Customs
+S0633,O0633,R006,W003,A007,UAE,Dubai,London,Express,2025-11-27,Delivered,23.0,24,0,1,
+S0634,O0634,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-27,Delivered,12.0,12,0,1,
+S0635,O0635,R005,W003,A007,UAE,Dubai,Singapore,Standard,2025-11-27,Delivered,21.5,22,0,1,
+S0636,O0636,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-27,Delivered,23.0,24,0,1,
+S0637,O0637,R006,W003,A007,UAE,Dubai,London,Express,2025-11-27,Delivered,22.0,24,0,1,
+S0638,O0638,R006,W003,A007,UAE,Dubai,London,Standard,2025-11-27,Delivered,25.0,24,1.0,0,Weather
+S0639,O0639,R002,W001,A003,India,Hyderabad,Chennai,Standard,2025-11-27,Delivered,26.0,14,12.0,0,Customs
+S0640,O0640,R002,W001,A002,India,Hyderabad,Chennai,Standard,2025-11-27,In Transit,,14,,,
+S0641,O0641,R006,W003,A009,UAE,Dubai,London,Express,2025-11-27,Delivered,21.0,24,0,1,
+S0642,O0642,R003,W002,A004,India,Mumbai,Delhi,Express,2025-11-27,Delivered,26.0,28,0,1,
+S0643,O0643,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-27,Delivered,9.0,12,0,1,
+S0644,O0644,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-27,Delivered,11.0,14,0,1,
+S0645,O0645,R004,W002,A004,India,Mumbai,Dubai,Express,2025-11-27,Returned,,18,,,
+S0646,O0646,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-27,Delivered,30.0,18,12.0,0,Capacity constraint
+S0647,O0647,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-27,Returned,,18,,,
+S0648,O0648,R006,W003,A007,UAE,Dubai,London,Express,2025-11-27,In Transit,,24,,,
+S0649,O0649,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-28,Delivered,30.0,24,6.0,0,Customs
+S0650,O0650,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-28,Delivered,23.5,24,0,1,
+S0651,O0651,R005,W003,A009,UAE,Dubai,Singapore,Express,2025-11-28,Delivered,20.0,22,0,1,
+S0652,O0652,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-28,Delivered,19.0,18,1.0,0,Capacity constraint
+S0653,O0653,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-28,Delivered,22.0,24,0,1,
+S0654,O0654,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-28,Delivered,24.0,24,0,1,
+S0655,O0655,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-28,Delivered,24.5,24,0.5,0,Traffic
+S0656,O0656,R003,W002,A006,India,Mumbai,Delhi,Express,2025-11-28,Delivered,25.0,28,0,1,
+S0657,O0657,R004,W002,A005,India,Mumbai,Dubai,Standard,2025-11-28,Delivered,17.0,18,0,1,
+S0658,O0658,R006,W003,A009,UAE,Dubai,London,Standard,2025-11-28,Delivered,23.0,24,0,1,
+S0659,O0659,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-28,Delivered,42.0,24,18.0,0,Customs
+S0660,O0660,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-28,Delivered,21.5,22,0,1,
+S0661,O0661,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-28,Delivered,23.0,24,0,1,
+S0662,O0662,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-28,Delivered,22.0,24,0,1,
+S0663,O0663,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-28,Delivered,10.0,12,0,1,
+S0664,O0664,R002,W001,A001,India,Hyderabad,Chennai,Standard,2025-11-28,Delivered,12.0,14,0,1,
+S0665,O0665,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-28,Delivered,20.0,22,0,1,
+S0666,O0666,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-28,Delivered,19.0,22,0,1,
+S0667,O0667,R007,W004,A011,Singapore,Singapore,Hong Kong,Standard,2025-11-28,Delivered,16.5,16,0.5,0,Capacity constraint
+S0668,O0668,R008,W004,A010,Singapore,Singapore,Sydney,Express,2025-11-28,Delivered,22.0,24,0,1,
+S0669,O0669,R002,W001,A002,India,Hyderabad,Chennai,Express,2025-11-28,Delivered,11.0,14,0,1,
+S0670,O0670,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-28,Delivered,26.0,28,0,1,
+S0671,O0671,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-28,Delivered,14.0,16,0,1,
+S0672,O0672,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-28,Delivered,26.0,28,0,1,
+S0673,O0673,R005,W003,A009,UAE,Dubai,Singapore,Standard,2025-11-29,Delivered,21.5,22,0,1,
+S0674,O0674,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-29,Delivered,17.0,18,0,1,
+S0675,O0675,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-29,Delivered,16.0,16,0,1,
+S0676,O0676,R007,W004,A011,Singapore,Singapore,Hong Kong,Express,2025-11-29,Delivered,13.0,16,0,1,
+S0677,O0677,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-29,Delivered,11.0,12,0,1,
+S0678,O0678,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-29,Delivered,16.0,16,0,1,
+S0679,O0679,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-29,Delivered,36.0,24,12.0,0,Capacity constraint
+S0680,O0680,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-29,Delivered,20.0,16,4.0,0,Traffic
+S0681,O0681,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-29,Delivered,23.0,24,0,1,
+S0682,O0682,R005,W003,A007,UAE,Dubai,Singapore,Express,2025-11-29,In Transit,,22,,,
+S0683,O0683,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-29,Delivered,24.0,24,0,1,
+S0684,O0684,R003,W002,A005,India,Mumbai,Delhi,Standard,2025-11-29,Delivered,25.0,28,0,1,
+S0685,O0685,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-29,Delivered,23.5,24,0,1,
+S0686,O0686,R006,W003,A008,UAE,Dubai,London,Standard,2025-11-29,Delivered,30.0,24,6.0,0,Weather
+S0687,O0687,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-29,Delivered,11.5,12,0,1,
+S0688,O0688,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-29,Delivered,24.0,12,12.0,0,Customs
+S0689,O0689,R005,W003,A008,UAE,Dubai,Singapore,Express,2025-11-29,Delivered,21.5,22,0,1,
+S0690,O0690,R007,W004,A012,Singapore,Singapore,Hong Kong,Standard,2025-11-29,Delivered,34.0,16,18.0,0,Capacity constraint
+S0691,O0691,R001,W001,A003,India,Hyderabad,Bengaluru,Standard,2025-11-29,Delivered,12.0,12,0,1,
+S0692,O0692,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-29,Delivered,10.0,12,0,1,
+S0693,O0693,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-29,Delivered,48.0,24,24.0,0,Capacity constraint
+S0694,O0694,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-29,Delivered,24.0,24,0,1,
+S0695,O0695,R005,W003,A008,UAE,Dubai,Singapore,Standard,2025-11-29,Delivered,21.0,22,0,1,
+S0696,O0696,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-29,Delivered,52.0,28,24.0,0,Weather
+S0697,O0697,R001,W001,A002,India,Hyderabad,Bengaluru,Standard,2025-11-30,Delivered,10.0,12,0,1,
+S0698,O0698,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,24.0,24,0,1,
+S0699,O0699,R007,W004,A012,Singapore,Singapore,Hong Kong,Express,2025-11-30,In Transit,,16,,,
+S0700,O0700,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-30,Delivered,21.0,24,0,1,
+S0701,O0701,R006,W003,A009,UAE,Dubai,London,Express,2025-11-30,Delivered,60.0,24,36.0,0,Capacity constraint
+S0702,O0702,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,22.0,24,0,1,
+S0703,O0703,R008,W004,A010,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,25.0,24,1.0,0,Capacity constraint
+S0704,O0704,R003,W002,A004,India,Mumbai,Delhi,Standard,2025-11-30,Delivered,28.0,28,0,1,
+S0705,O0705,R006,W003,A008,UAE,Dubai,London,Express,2025-11-30,Delivered,24.0,24,0,1,
+S0706,O0706,R001,W001,A001,India,Hyderabad,Bengaluru,Standard,2025-11-30,Delivered,10.0,12,0,1,
+S0707,O0707,R001,W001,A003,India,Hyderabad,Bengaluru,Express,2025-11-30,Delivered,10.0,12,0,1,
+S0708,O0708,R004,W002,A006,India,Mumbai,Dubai,Express,2025-11-30,Delivered,16.0,18,0,1,
+S0709,O0709,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,22.0,24,0,1,
+S0710,O0710,R003,W002,A005,India,Mumbai,Delhi,Express,2025-11-30,Delivered,25.0,28,0,1,
+S0711,O0711,R001,W001,A001,India,Hyderabad,Bengaluru,Express,2025-11-30,Delivered,9.0,12,0,1,
+S0712,O0712,R008,W004,A011,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,23.0,24,0,1,
+S0713,O0713,R002,W001,A003,India,Hyderabad,Chennai,Express,2025-11-30,Delivered,13.5,14,0,1,
+S0714,O0714,R004,W002,A006,India,Mumbai,Dubai,Standard,2025-11-30,Delivered,42.0,18,24.0,0,Weather
+S0715,O0715,R004,W002,A005,India,Mumbai,Dubai,Express,2025-11-30,Delivered,17.5,18,0,1,
+S0716,O0716,R004,W002,A004,India,Mumbai,Dubai,Standard,2025-11-30,Delivered,17.0,18,0,1,
+S0717,O0717,R007,W004,A010,Singapore,Singapore,Hong Kong,Express,2025-11-30,Delivered,15.5,16,0,1,
+S0718,O0718,R008,W004,A012,Singapore,Singapore,Sydney,Standard,2025-11-30,Delivered,21.0,24,0,1,
+S0719,O0719,R006,W003,A009,UAE,Dubai,London,Express,2025-11-30,In Transit,,24,,,
+S0720,O0720,R008,W004,A012,Singapore,Singapore,Sydney,Express,2025-11-30,Delivered,22.0,24,0,1,
